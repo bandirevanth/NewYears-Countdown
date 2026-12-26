@@ -1,2 +1,2 @@
 # Countdown-Timer
-A countdown timer for New Years' 2026.
+A countdown timer for New Year's 2027
